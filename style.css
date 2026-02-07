@@ -1,0 +1,50 @@
+body{
+  background-image: linear-gradient(to right, yellow,violet);
+  background-size: cover;
+  
+}
+
+#parent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 650px;
+}
+
+#landingPage{
+  background-color: white;
+  width: 360px;
+  /* margin-top: 18%;
+  margin-left:40%;
+  height: 250px; */
+  border-radius: 10px;
+ 
+}
+
+#btn {
+  margin-left: 123px;
+  margin-top: 20px;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 5px;
+  font-family: sans-serif;
+}
+
+#result{
+  margin-left: 122px;
+  margin-top: 20px;
+  text-decoration: solid;
+ 
+}
+
+p,h1{
+  text-align: center;
+  
+}
+h1{
+  padding-top: 10px ;
+  font-family: sans-serif;
+}
+
